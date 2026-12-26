@@ -1,0 +1,13 @@
+{
+  "name": "nfs-concepts",
+  "private": true,
+  "type": "module",
+  "description": "Three interactive concept prototypes for naturefacilityservices.com plus a launcher. Not the production site.",
+  "scripts": {
+    "serve": "node tools/serve.mjs . 8790",
+    "shoot": "node tools/shoot.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

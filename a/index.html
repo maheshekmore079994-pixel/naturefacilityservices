@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nature Facility Services: bird netting, balcony safety nets and pest control, floor by floor across Mumbai</title>
+<meta name="description" content="Bird netting, balcony safety nets, mosquito mesh, duct netting and pest control for Mumbai societies. Free site survey, written quote the same day, fitted in one visit. Four offices across the MMR.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23E8ECF1'/%3E%3Cpath d='M6 6h20v20H6zM6 13h20M6 20h20M13 6v20M20 6v20' fill='none' stroke='%2317A05E' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Text:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#story">Skip to the floors</a>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="Nature Facility Services, home">
+    <img src="../shared/img/brand-facility-logo.png" alt="Nature Facility Services" width="146" height="40">
+  </a>
+  <nav aria-label="Page">
+    <a href="#story">Floors</a>
+    <a href="#index">Services</a>
+    <a href="#areas">Areas</a>
+    <a href="#process">Process</a>
+    <a class="call" href="tel:+918779919045">+91 87799 19045</a>
+  </nav>
+  <a class="concepts" href="../index.html">Concepts</a>
+</header>
+
+<main id="top">
+  <div class="sheet">
+    <!-- Sticky drawing column -->
+    <div class="stage-col">
+      <div class="stage" id="stage">
+        <div class="stage-title">
+          <span class="sheet-no">Sheet A-01</span>
+          <span class="sheet-name">Typical society tower, elevation</span>
+        </div>
+        <canvas id="tower" aria-hidden="true"></canvas>
+        <div class="fallback" id="fallback" hidden></div>
+        <svg class="anno" id="anno" aria-hidden="true"></svg>
+        <div class="labels" id="labels" aria-hidden="true"></div>
+        <div class="hover-tag" id="hovertag" role="status" aria-live="polite"></div>
+        <div class="stage-foot">
+          <button type="button" class="explode" id="explode" aria-pressed="false">Open the building</button>
+          <p class="hint" id="hint">Hover an opening to see what goes there</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scrolling copy column -->
+    <div class="copy-col">
+      <section class="hero" aria-labelledby="h1">
+        <p class="kicker">Bird netting, safety nets and pest control for Mumbai societies</p>
+        <h1 id="h1">Your building, floor by floor, with nothing getting in.</h1>
+        <p class="lede">A pigeon on the seventh floor, mosquitoes on the second, termites under the plinth. Every opening has a right answer. Scroll the tower and we will show you each one.</p>
+        <div class="cta">
+          <a class="btn primary" href="https://wa.me/918779919045?text=Hi%2C%20I%20would%20like%20a%20free%20netting%20survey." target="_blank" rel="noopener">Book a free survey on WhatsApp</a>
+          <a class="btn" href="tel:+918779919045">Call +91 87799 19045</a>
+        </div>
+        <dl class="facts">
+          <div><dt>Serving Mumbai since</dt><dd>2018</dd></div>
+          <div><dt>Localities served</dt><dd>80+</dd></div>
+          <div><dt>Offices across MMR</dt><dd>4</dd></div>
+          <div><dt>Five-star Google reviews</dt><dd>27</dd></div>
+        </dl>
+      </section>
+
+      <section class="story" id="story" aria-labelledby="story-h">
+        <h2 id="story-h">Six floors, six jobs</h2>
+        <p class="story-intro">The drawing follows you. Each floor below is a real service, with the specification we would write into your quote.</p>
+
+        <article class="floor" data-story="0" id="f-basement">
+          <p class="lvl"><span class="mark">B</span>Basement and footing line</p>
+          <h3>Termite treatment</h3>
+          <p>Post-construction drilling and chemical barrier treatment for subterranean termites. Treatment creates a chemical barrier between the soil and the structure.</p>
+          <dl class="spec">
+            <div><dt>Method</dt><dd>Drill and inject barrier along the plinth</dd></div>
+            <div><dt>Cover</dt><dd>Multi-year warranty, pre-purchase inspections</dd></div>
+          </dl>
+          <button type="button" class="more" data-service="termite-treatment">Service details</button>
+        </article>
+
+        <article class="floor" data-story="1" id="f-ground">
+          <p class="lvl"><span class="mark">G</span>Ground floor, stilt parking</p>
+          <h3>Rat and rodent control</h3>
+          <p>Rats reach upper floors along drain pipes, cable trays and conduits. Control that lasts combines trapping and baiting with proofing: closing the routes the rats use.</p>
+          <dl class="spec">
+            <div><dt>Perimeter</dt><dd>Tamper-proof bait stations around the plinth</dd></div>
+            <div><dt>Pipes</dt><dd>Smooth metal rat guards on every riser</dd></div>
+          </dl>
+          <button type="button" class="more" data-service="rodent-control">Service details</button>
+        </article>
+
+        <article class="floor" data-story="2" id="f-second">
+          <p class="lvl"><span class="mark">2</span>Second floor, kitchen window</p>
+          <h3>Mosquito netting</h3>
+          <p>Fitted insect mesh for windows, doors and beds that stops dengue and malaria at the frame. The room stays ventilated and the mosquitoes stay outside.</p>
+          <dl class="spec">
+            <div><dt>Mesh</dt><dd>Fibreglass or stainless, 18 to 20 holes per inch</dd></div>
+            <div><dt>Frames</dt><dd>Sliding, hinged, pleated or magnetic, powder-coated to match</dd></div>
+          </dl>
+          <svg class="swatch" viewBox="0 0 96 40" aria-hidden="true"><rect width="96" height="40" fill="url(#mesh-fine)"/></svg>
+          <button type="button" class="more" data-service="mosquito-netting">Service details</button>
+        </article>
+
+        <article class="floor" data-story="3" id="f-fourth">
+          <p class="lvl"><span class="mark">4</span>Fourth floor, open passage</p>
+          <h3>Balcony safety nets</h3>
+          <p>Fall-protection nets for balconies and open corridors on upper floors. A safety net closes the gap between the railing and the slab above.</p>
+          <dl class="spec">
+            <div><dt>Net</dt><dd>Knotted nylon, cat and dog proof mesh sizes available</dd></div>
+            <div><dt>Anchors</dt><dd>At 300 mm centres into structural concrete</dd></div>
+          </dl>
+          <svg class="swatch" viewBox="0 0 96 40" aria-hidden="true"><rect width="96" height="40" fill="url(#mesh-knot)"/></svg>
+          <button type="button" class="more" data-service="balcony-safety-nets">Service details</button>
+        </article>
+
+        <article class="floor" data-story="4" id="f-duct">
+          <p class="lvl"><span class="mark">5</span>Fifth floor, service duct</p>
+          <h3>Duct and shaft netting</h3>
+          <p>The service ducts behind bathrooms and kitchens are where pigeons breed. Droppings pile up on pipes, nests block drains and the smell reaches every flat on the shaft.</p>
+          <dl class="spec">
+            <div><dt>Scope</dt><dd>Whole-building shaft programmes, quoted per shaft or per flat</dd></div>
+            <div><dt>Access</dt><dd>Rope or scaffold, with cleaning of droppings before netting</dd></div>
+          </dl>
+          <button type="button" class="more" data-service="duct-area-netting">Service details</button>
+        </article>
+
+        <article class="floor" data-story="5" id="f-seventh">
+          <p class="lvl"><span class="mark">7</span>Seventh floor, balcony</p>
+          <h3>Bird netting</h3>
+          <p>Pigeon droppings are acidic. Left on a parapet or an AC ledge they eat into paint and stain stone. A correctly tensioned net ends all of it in a single visit, and you stop noticing it within a week.</p>
+          <dl class="spec">
+            <div><dt>Mesh</dt><dd>UV-stabilised HDPE, 25, 50 or 75 mm, or transparent nylon</dd></div>
+            <div><dt>Fixing</dt><dd>Stainless hooks, tensioned border rope, zip openings for AC service</dd></div>
+          </dl>
+          <svg class="swatch" viewBox="0 0 96 40" aria-hidden="true"><rect width="96" height="40" fill="url(#mesh-50)"/></svg>
+          <button type="button" class="more" data-service="bird-netting">Service details</button>
+          <p class="story-end">Open the building to see all six at once, or hover any opening in the drawing.</p>
+        </article>
+      </section>
+    </div>
+  </div>
+
+  <!-- Service index: typographic list, netting first -->
+  <section class="index" id="index" aria-labelledby="index-h">
+    <div class="index-head">
+      <h2 id="index-h">Everything we fit and treat</h2>
+      <p>Twenty-eight services. Netting and safety work is what we are known for; the pest and facility programmes come from our sister company and the same technicians do both.</p>
+    </div>
+    <div class="index-groups">
+        <section class="idx-group idx-netting">
+          <h3>Netting and bird control<small>7</small></h3>
+          <ol>
+            <li><button type="button" data-service="bird-netting"><span class="n">Bird netting</span><span class="s">Pigeon and bird netting for balconies, ducts, windows and whole facades.</span></button></li>
+            <li><button type="button" data-service="balcony-safety-nets"><span class="n">Balcony safety nets</span><span class="s">Fall-protection nets for balconies and open corridors on upper floors.</span></button></li>
+            <li><button type="button" data-service="mosquito-netting"><span class="n">Mosquito netting</span><span class="s">Fitted insect mesh for windows, doors and beds that stops dengue and malaria at the frame.</span></button></li>
+            <li><button type="button" data-service="invisible-grill"><span class="n">Invisible grill</span><span class="s">Stainless steel cable grills that secure a balcony without bars.</span></button></li>
+            <li><button type="button" data-service="bird-spikes"><span class="n">Bird spikes</span><span class="s">Polycarbonate and stainless spikes for ledges, signboards and parapets.</span></button></li>
+            <li><button type="button" data-service="duct-area-netting"><span class="n">Duct and shaft netting</span><span class="s">Closing the pigeon highway that runs through every tower.</span></button></li>
+            <li><button type="button" data-service="construction-safety-nets"><span class="n">Construction safety nets</span><span class="s">Debris and fall-arrest nets for sites, scaffolds and facade works.</span></button></li>
+          </ol>
+        </section>
+        <section class="idx-group idx-safety">
+          <h3>Safety and access<small>2</small></h3>
+          <ol>
+            <li><button type="button" data-service="children-and-pet-safety"><span class="n">Children and pet safety</span><span class="s">A survey of a flat for every gap a child or a pet can get through, and the fix for each.</span></button></li>
+            <li><button type="button" data-service="rat-guard-installation"><span class="n">Rat guard installation</span><span class="s">Metal cones and collars on pipes and cables that rodents climb.</span></button></li>
+          </ol>
+        </section>
+        <section class="idx-group idx-pest">
+          <h3>Pest control<small>16</small></h3>
+          <ol>
+            <li><button type="button" data-service="residential-pest-control"><span class="n">Residential pest control</span><span class="s">Annual contracts for flats and bungalows covering cockroaches, ants, mosquitoes and rodents.</span></button></li>
+            <li><button type="button" data-service="commercial-pest-control"><span class="n">Commercial pest control</span><span class="s">Audit-ready pest management for offices, hotels, restaurants, hospitals and schools.</span></button></li>
+            <li><button type="button" data-service="termite-treatment"><span class="n">Termite treatment</span><span class="s">Post-construction drilling and chemical barrier treatment for subterranean termites.</span></button></li>
+            <li><button type="button" data-service="pre-construction-anti-termite"><span class="n">Pre-construction anti-termite</span><span class="s">Soil treatment at foundation stage, to IS 6313 standards.</span></button></li>
+            <li><button type="button" data-service="mosquito-control"><span class="n">Mosquito control</span><span class="s">Fogging, larvicide and residual spray for homes, societies and sites.</span></button></li>
+            <li><button type="button" data-service="cockroach-control"><span class="n">Cockroach control</span><span class="s">Gel baiting and crack-and-crevice treatment with no smell and no need to leave the kitchen.</span></button></li>
+            <li><button type="button" data-service="rodent-control"><span class="n">Rat and rodent control</span><span class="s">Bait stations, traps, proofing and rat guards for homes, godowns and societies.</span></button></li>
+            <li><button type="button" data-service="bed-bugs-treatment"><span class="n">Bed bugs treatment</span><span class="s">Two-visit residual treatment of beds, furniture and skirting.</span></button></li>
+            <li><button type="button" data-service="wood-borer-treatment"><span class="n">Wood borer treatment</span><span class="s">Injection and surface treatment for powder-post beetles in furniture and fittings.</span></button></li>
+            <li><button type="button" data-service="general-pest-control"><span class="n">General pest control</span><span class="s">A single-visit treatment for the common household pests before a move, a function or a season.</span></button></li>
+            <li><button type="button" data-service="flies-control"><span class="n">Flies control</span><span class="s">Fly control for kitchens, canteens, dairies and waste areas.</span></button></li>
+            <li><button type="button" data-service="ants-pest-control"><span class="n">Ants pest control</span><span class="s">Gel baits carried back to the nest, for black, red and pharaoh ants.</span></button></li>
+            <li><button type="button" data-service="gel-treatment"><span class="n">Gel treatment</span><span class="s">The odourless, no-evacuation option for kitchens and offices.</span></button></li>
+            <li><button type="button" data-service="herbal-pest-control"><span class="n">Herbal pest control</span><span class="s">Plant-based treatments for homes that want to avoid synthetic chemicals.</span></button></li>
+            <li><button type="button" data-service="industrial-pest-control"><span class="n">Industrial pest control</span><span class="s">Programmes for factories, warehouses, pharma and food plants.</span></button></li>
+            <li><button type="button" data-service="honeycomb-removal"><span class="n">Honeycomb removal</span><span class="s">Safe removal of bee and wasp nests from facades, trees and terraces.</span></button></li>
+          </ol>
+        </section>
+        <section class="idx-group idx-facility">
+          <h3>Facility care<small>3</small></h3>
+          <ol>
+            <li><button type="button" data-service="sanitization-services"><span class="n">Sanitisation services</span><span class="s">Disinfection fogging and surface sanitising for offices, schools and homes.</span></button></li>
+            <li><button type="button" data-service="housekeeping-services"><span class="n">Housekeeping services</span><span class="s">Deep cleaning of homes and offices, one-off or on contract.</span></button></li>
+            <li><button type="button" data-service="weed-management"><span class="n">Weed management</span><span class="s">Removal of plants growing out of walls, terraces, drains and compound areas.</span></button></li>
+          </ol>
+        </section>
+    </div>
+  </section>
+
+  <!-- Service areas: schematic map -->
+  <section class="areas" id="areas" aria-labelledby="areas-h">
+    <div class="areas-copy">
+      <h2 id="areas-h">Where we work</h2>
+      <p>Mumbai, Navi Mumbai, Thane and the Central Line up to Kasara, from four offices. Hover a zone on the schematic, or pick one below.</p>
+      <div class="zone-tabs" role="tablist" aria-label="Service zones" id="zonetabs"></div>
+      <div class="zone-detail" id="zonedetail" role="tabpanel"></div>
+    </div>
+    <figure class="map-wrap">
+      <svg class="map" id="map" viewBox="0 0 640 720" role="img" aria-labelledby="map-title">
+        <title id="map-title">Schematic map of the Mumbai Metropolitan Region with the five service zones and four offices</title>
+        <defs>
+          <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#17A05E" stroke-width="1"/></pattern>
+          <pattern id="mesh-fine" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4M0 0V4" stroke="#17A05E" stroke-width=".6" fill="none"/></pattern>
+          <pattern id="mesh-50" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0H10M0 0V10" stroke="#17A05E" stroke-width=".9" fill="none"/></pattern>
+          <pattern id="mesh-knot" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0H12M0 0V12" stroke="#17A05E" stroke-width="1.3" fill="none"/><circle cx="0" cy="0" r="1.3" fill="#17A05E"/><circle cx="12" cy="0" r="1.3" fill="#17A05E"/><circle cx="0" cy="12" r="1.3" fill="#17A05E"/><circle cx="12" cy="12" r="1.3" fill="#17A05E"/></pattern>
+        </defs>
+        <!-- water: Arabian Sea, Thane Creek and the harbour are whatever the land leaves open -->
+        <rect class="sea" x="0" y="0" width="640" height="720"/>
+        <rect x="0" y="0" width="640" height="720" fill="url(#hatch)" opacity=".14"/>
+        <!-- Salsette island, west half -->
+        <path class="zone" data-zone="western-suburbs" d="M165 135 L235 118 L300 138 L300 180 L305 240 L300 300 L295 360 L290 402 L255 418 L225 400 L205 340 L190 280 L180 220 L170 170 Z"/>
+        <!-- Salsette island, east half, bounded by Thane Creek -->
+        <path class="zone" data-zone="eastern-suburbs" d="M300 138 L350 128 L372 170 L378 230 L372 290 L365 350 L350 410 L330 440 L302 432 L290 402 L295 360 L300 300 L305 240 L300 180 Z"/>
+        <!-- Mumbai island, the peninsula running south to Colaba -->
+        <path class="zone" data-zone="south-mumbai" d="M255 418 L302 432 L312 480 L306 540 L300 600 L296 650 L290 692 L274 700 L264 662 L250 630 L240 600 L238 560 L245 500 Z"/>
+        <!-- Thane and the Kalyan belt across the top, out to Kasara -->
+        <path class="zone" data-zone="thane-kalyan-belt" d="M330 128 L350 128 L372 170 L395 186 L445 184 L500 200 L560 180 L630 170 L630 20 L330 25 Z"/>
+        <!-- Navi Mumbai, the long strip east of the creek down to Panvel -->
+        <path class="zone" data-zone="navi-mumbai" d="M402 196 L442 194 L470 240 L500 300 L520 380 L540 460 L522 540 L472 560 L432 500 L416 420 L406 330 L398 250 Z"/>
+        <!-- railway lines: Western, Central (the split of Salsette), Harbour -->
+        <path class="rail" d="M286 690 C270 600 262 500 258 420 C245 360 225 300 208 230 C198 190 190 160 184 128"/>
+        <path class="rail central" d="M296 688 C298 620 290 540 285 470 C290 440 300 420 302 400 C305 340 305 280 310 220 C318 180 340 150 380 140 C420 150 460 160 500 132 C530 120 556 118 574 95 C590 70 605 45 620 30"/>
+        <path class="rail" d="M296 688 C305 620 310 560 306 500 C305 460 320 440 340 430 C370 400 395 360 410 330 C420 370 426 410 432 440 C470 440 500 455 522 470"/>
+        <!-- offices -->
+        <g class="office" transform="translate(332 262)"><circle r="7"/><circle r="2.2"/><text x="12" y="4">Head office, Powai</text></g>
+        <g class="office" transform="translate(322 300)"><circle r="5"/><text x="10" y="4">Vikhroli</text></g>
+        <g class="office" transform="translate(556 118)"><circle r="5"/><text x="10" y="4">Badlapur</text></g>
+        <g class="office" transform="translate(592 54)"><circle r="5"/><text x="-10" y="4" text-anchor="end">Vasind</text></g>
+        <!-- labels -->
+        <text class="zl" x="140" y="564">South Mumbai</text><line class="leader" x1="236" y1="560" x2="246" y2="560"/>
+        <text class="zl" x="196" y="262">Western suburbs</text>
+        <text class="zl" x="326" y="385" text-anchor="middle" transform="rotate(-78 326 385)">Eastern suburbs</text>
+        <text class="zl" x="436" y="440">Navi Mumbai</text>
+        <text class="zl" x="400" y="80">Thane and the Kalyan belt</text>
+        <text class="sea-l" x="50" y="420">Arabian Sea</text>
+        <text class="sea-l" x="388" y="300" text-anchor="middle" transform="rotate(-84 388 300)">Thane Creek</text>
+        <text class="sea-l" x="340" y="610">Mumbai Harbour</text>
+        <text class="rail-l" x="470" y="150">Central Line to Kasara</text>
+      </svg>
+      <figcaption>Schematic, not to scale. Rail lines are shown because our locality list follows the stations.</figcaption>
+    </figure>
+  </section>
+
+  <!-- Process: a dimension line with four ticks -->
+  <section class="process" id="process" aria-labelledby="process-h">
+    <h2 id="process-h">From survey to service report</h2>
+    <ol class="steps">
+      <li><span class="tick">01</span><h3>Site survey</h3><p>A technician visits, measures every opening and photographs the problem. The survey is free in all our service areas.</p></li>
+      <li><span class="tick">02</span><h3>Quotation</h3><p>You get a written quote the same day with mesh size, material, anchoring method and warranty spelled out.</p></li>
+      <li><span class="tick">03</span><h3>Installation</h3><p>Net is cut to size in our workshop and fitted in one visit, usually two to three hours for a balcony.</p></li>
+      <li><span class="tick">04</span><h3>Service report</h3><p>Photos of every anchor, the warranty card and a reminder date for the annual inspection.</p></li>
+    </ol>
+    <div class="plates">
+      <figure><img loading="eager" src="../shared/img/work/24.webp" alt="Stainless rat guards fitted on a drain pipe" width="270" height="338"><figcaption>Plate 1. Rat guards on a riser</figcaption></figure>
+      <figure><img loading="eager" src="../shared/img/work/1.webp" alt="Technician treating a wall inside a flat" width="270" height="338"><figcaption>Plate 2. Technician at work, residential visit</figcaption></figure>
+      <figure><img loading="lazy" src="../shared/img/work/9.webp" alt="Honeycomb under a balcony slab on a high floor" width="270" height="338"><figcaption>Plate 3. Honeycomb under a balcony slab</figcaption></figure>
+      <figure><img loading="lazy" src="../shared/img/work/36.webp" alt="Technician fixing at a window frame" width="270" height="338"><figcaption>Plate 4. Fixing at a window frame</figcaption></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="foot-brand">
+    <img src="../shared/img/brand-facility-logo.png" alt="Nature Facility Services" width="200" height="55" loading="lazy">
+    <p>Nature Facility Services is the netting and facility arm of Nature Pest Services. Licensed pest control operator, State of Maharashtra. ISO 9001 certified.</p>
+  </div>
+  <dl class="foot-grid">
+    <div><dt>Call</dt><dd><a href="tel:+918779919045">+91 87799 19045</a><br><a href="tel:+918355909466">+91 83559 09466</a></dd></div>
+    <div><dt>WhatsApp</dt><dd><a href="https://wa.me/918779919045" target="_blank" rel="noopener">wa.me/918779919045</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:info@naturefacilityservices.com">info@naturefacilityservices.com</a></dd></div>
+    <div><dt>Hours</dt><dd>Monday to Saturday, 9:00 am to 7:00 pm</dd></div>
+    <div><dt>Head office, Powai</dt><dd>Office No. 87, Ground Floor, Heera Panna Shopping Complex, Hiranandani Gardens, Powai, Mumbai 400076</dd></div>
+    <div><dt>Branches</dt><dd>Vikhroli (W), Badlapur (W), Vasind (W)</dd></div>
+  </dl>
+  <p class="foot-note">Concept prototype A, "The Building, Floor by Floor". Net drawings are illustrative and not an engineering specification.</p>
+</footer>
+
+<!-- Service summary panel -->
+<aside class="panel" id="panel" hidden aria-labelledby="panel-h" role="dialog" aria-modal="false">
+  <button type="button" class="close" id="panel-close" aria-label="Close service details">Close</button>
+  <p class="panel-group" id="panel-group"></p>
+  <h2 id="panel-h"></h2>
+  <p id="panel-intro"></p>
+  <ul id="panel-features"></ul>
+  <dl id="panel-faq"></dl>
+  <div class="cta">
+    <a class="btn primary" id="panel-wa" href="https://wa.me/918779919045" target="_blank" rel="noopener">Ask about this on WhatsApp</a>
+    <a class="btn" href="tel:+918779919045">Call +91 87799 19045</a>
+  </div>
+</aside>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nature Facility Services: three concept prototypes</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --paper:#e9ecec; --ink:#141a1b; --rule:#9aa3a3; --a:#1f3a5f; --b:#2d6b4a; --d:#5a2d6b; }
+* { box-sizing:border-box; }
+html, body { margin:0; background:var(--paper); color:var(--ink); font:400 17px/1.5 Geist, system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
+main { max-width:1180px; margin:0 auto; padding:48px 24px 80px; }
+h1 { font:400 clamp(40px, 6vw, 84px)/0.98 "Instrument Serif", Georgia, serif; letter-spacing:-0.02em; margin:0 0 20px; max-width:14ch; }
+h1 i { font-style:italic; }
+.lede { max-width:62ch; margin:0 0 44px; color:#3b4546; }
+.lede p { margin:0 0 10px; }
+ol.concepts { list-style:none; margin:0; padding:0; border-top:1px solid var(--rule); }
+ol.concepts li { display:grid; grid-template-columns: 72px 1fr 1fr auto; gap:28px; align-items:start; padding:30px 0; border-bottom:1px solid var(--rule); }
+.letter { font:400 64px/0.9 "Instrument Serif", Georgia, serif; color:var(--c); }
+h2 { font:500 24px/1.2 Geist, sans-serif; margin:4px 0 8px; letter-spacing:-0.01em; }
+h2 small { display:block; font-weight:400; font-size:15px; color:#4e5859; margin-top:4px; }
+p { margin:0 0 8px; }
+.look { font-size:15px; color:#3b4546; }
+.look b { color:var(--ink); font-weight:500; }
+a.open { display:inline-block; border:1.5px solid var(--c); color:var(--c); text-decoration:none; padding:12px 18px; border-radius:999px; font-weight:500; white-space:nowrap; }
+a.open:hover, a.open:focus-visible { background:var(--c); color:#fff; outline:none; }
+a.open:focus-visible { box-shadow:0 0 0 3px var(--paper), 0 0 0 5px var(--c); }
+.note { margin-top:36px; font-size:15px; color:#3b4546; max-width:70ch; }
+.note code { font:13px/1 ui-monospace, Consolas, monospace; background:#dfe4e4; padding:2px 6px; border-radius:4px; }
+kbd { font:13px/1 ui-monospace, Consolas, monospace; border:1px solid var(--rule); border-radius:4px; padding:2px 6px; background:#f4f6f6; }
+@media (max-width: 860px) {
+  ol.concepts li { grid-template-columns: 48px 1fr; }
+  .letter { font-size:44px; }
+  .look { grid-column: 2; }
+  a.open { grid-column: 2; justify-self:start; }
+}
+@media (prefers-reduced-motion: no-preference) { a.open { transition: background .18s, color .18s; } }
+</style>
+</head>
+<body>
+<main>
+  <img src="shared/img/brand-facility-logo.png" alt="Nature Facility Services" width="219" height="60" style="display:block;margin:0 0 28px">
+  <h1>Three ways to build <i>naturefacilityservices.com</i></h1>
+  <div class="lede">
+    <p>Working prototypes, not mockups. Each opens in this tab; use the small “Concepts” link inside each one to come back. They share the same verified content (28 services, 80 localities, phones, process) and differ in everything else.</p>
+    <p>Try each on a phone as well as a laptop. Resize the window. Turn on “reduce motion” in your OS to see the calm versions.</p>
+  </div>
+
+  <ol class="concepts">
+    <li style="--c: var(--a)">
+      <span class="letter" aria-hidden="true">A</span>
+      <div>
+        <h2>The Building, Floor by Floor <small>Architectural line drawing, 3D tower, service discovery by floor</small></h2>
+        <p>A Mumbai society building drawn as an architect’s set. The camera climbs the tower as you read, each floor getting its net or treatment. Open the building to see every service in its place.</p>
+      </div>
+      <p class="look"><b>Look for:</b> hover or tap a balcony on the tower; the “Open the building” exploded view; the schematic map of service areas.</p>
+      <a class="open" href="a/">Open A</a>
+    </li>
+    <li style="--c: var(--b)">
+      <span class="letter" aria-hidden="true">B</span>
+      <div>
+        <h2>Tension <small>Real net physics, cinematic photography, spec-sheet typography</small></h2>
+        <p>The net is the brand. Pull it, let go, watch it snap back on its border rope. Change the mesh from 25 to 75 mm and see what each size stops. Photographs do the rest.</p>
+      </div>
+      <p class="look"><b>Look for:</b> drag the net in the hero; the mesh selector; “Drop the weight” on the safety net; the before/after slider.</p>
+      <a class="open" href="b/">Open B</a>
+    </li>
+    <li style="--c: var(--d)">
+      <span class="letter" aria-hidden="true">D</span>
+      <div>
+        <h2>The Living Building <small>One continuous WebGL world, dusk to dawn, hotspots and kinetic chapters</small></h2>
+        <p>A night in the life of a building. The sky changes with your scroll, window lights come on, pigeons roost, nets go up, and dawn arrives with the building clean. Hotspots open each service in place.</p>
+      </div>
+      <p class="look"><b>Look for:</b> scroll slowly and watch the sky; click the hotspots; “Open the building”; the Measure, Cut, Tension, Anchor chapter.</p>
+      <a class="open" href="d/">Open D</a>
+    </li>
+  </ol>
+
+  <p class="note">Prototype stage: creative quality first, optimisation after a direction is chosen. The live site and its source are untouched; this folder is separate (<code>sites/nfs-concepts</code>). Photographs from past jobs still carry the Nature Pest Services watermark and are used small for that reason.</p>
+</main>
+</body>
+</html>

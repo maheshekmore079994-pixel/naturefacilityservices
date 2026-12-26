@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nature Facility Services | The Living Building (Concept D)</title>
+<meta name="description" content="Bird netting, balcony safety nets, mosquito mesh and pest control across Mumbai, Navi Mumbai and Thane. One building, one night, every ledge protected.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Familjen+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+<a class="brand" href="#evening"><img src="../shared/img/brand-facility-logo.png" alt="Nature Facility Services" width="138" height="38"></a>
+<a class="concepts" href="../index.html">Concepts</a>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="fallback" id="fallback" aria-hidden="true"></div>
+
+<div class="hs-layer" id="hs-layer"></div>
+
+<nav aria-label="Chapters">
+  <ol class="rail" id="rail">
+    <li><button type="button" data-to="evening"><span>Evening</span></button></li>
+    <li><button type="button" data-to="dusk"><span>Dusk</span></button></li>
+    <li><button type="button" data-to="night"><span>Night</span></button></li>
+    <li><button type="button" data-to="dawn"><span>Dawn</span></button></li>
+    <li><button type="button" data-to="contact"><span>Contact</span></button></li>
+    <div class="prog" aria-hidden="true"><i id="rail-prog"></i></div>
+  </ol>
+</nav>
+
+<main>
+  <section class="chapter hero" id="evening">
+    <div class="col">
+      <h1 id="hero-h1"><span class="ln"><span>Every evening the pigeons</span></span><span class="ln"><span>choose a ledge.</span></span><span class="ln"><span>Make sure it isn't yours.</span></span></h1>
+      <p class="lede">Bird netting, balcony safety nets and facility care for high-rise homes and offices across Mumbai, Navi Mumbai and Thane. Fitted in one visit, with a free survey first.</p>
+      <div class="actions">
+        <a class="btn" id="cta-wa" href="#contact">Book a free survey on WhatsApp</a>
+        <a class="link" id="cta-call" href="#contact">Call us</a>
+      </div>
+      <p class="scroll-hint">Scroll through one night in the life of a building</p>
+    </div>
+  </section>
+
+  <section class="chapter dusk right" id="dusk">
+    <div class="col">
+      <h2 class="kinetic">Dusk. The ledges fill up.</h2>
+      <p class="lede">At sundown pigeons come home to the same balconies, duct shafts and parapets they slept on last night. Each marker on the building is a place we have a fix for.</p>
+      <p class="dim">Tap a marker to see the net or treatment drawn in place. Open the building to see every floor at once.</p>
+      <div class="actions">
+        <button class="btn ghost" type="button" id="explode" aria-pressed="false">Open the building</button>
+        <span class="caption" id="explode-hint">Floors separate so you can read what is done on each.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter night" id="night">
+    <div class="col">
+      <h2 class="kinetic">Night. The work, in four words.</h2>
+      <p class="lede">Most of our installations are done while the building is quiet. Four words describe the craft, and our four-step process sits behind them.</p>
+    </div>
+    <div class="words" id="words">
+      <article class="word" data-a="glass-facade" data-b="glass-facade" data-cap="A glass facade; nets are fitted to openings like these. Illustrative.">
+        <div class="txt"><h3 class="kw">Measure</h3><p class="step" data-step="0"></p><p data-steptext="0"></p></div>
+        <figure class="ph" data-ph="0"><figcaption>A glass facade; nets are fitted to openings like these. Illustrative.</figcaption></figure>
+      </article>
+      <article class="word" data-a="construction-nets" data-b="construction-nets" data-cap="Construction safety nets on a rising tower. Illustrative.">
+        <div class="txt"><h3 class="kw">Cut</h3><p class="step" data-step="1"></p><p data-steptext="1"></p></div>
+        <figure class="ph" data-ph="1"><figcaption>Construction safety nets on a rising tower. Illustrative.</figcaption></figure>
+      </article>
+      <article class="word" data-a="apartment" data-b="apartment" data-cap="Apartment balconies and windows, the openings we net. Illustrative.">
+        <div class="txt"><h3 class="kw">Tension</h3><p class="step" data-step="2"></p><p data-steptext="2"></p></div>
+        <figure class="ph" data-ph="2"><figcaption>Apartment balconies and windows, the openings we net. Illustrative.</figcaption></figure>
+      </article>
+      <article class="word" data-a="house" data-b="house" data-cap="A house front at dusk. Illustrative.">
+        <div class="txt"><h3 class="kw">Anchor</h3><p class="step" data-step="3"></p><p data-steptext="3"></p></div>
+        <figure class="ph" data-ph="3"><figcaption>A house front at dusk. Illustrative.</figcaption></figure>
+      </article>
+      <div class="strip"><p class="strip-k">From the job sheet. Our own site photos, shown small.</p><div class="thumbs">
+        <img loading="lazy" alt="Job photo: net being fitted" src="../shared/img/work/36.webp"><img loading="lazy" alt="Job photo: duct shaft net" src="../shared/img/work/48.webp"><img loading="lazy" alt="Job photo: balcony net" src="../shared/img/work/7.webp"><img loading="lazy" alt="Job photo: facade net" src="../shared/img/work/32.webp"><img loading="lazy" alt="Job photo" src="../shared/img/work/12.webp"><img loading="lazy" alt="Job photo" src="../shared/img/work/24.webp">
+      </div></div>
+    </div>
+  </section>
+
+  <section class="chapter dawn" id="dawn">
+    <div class="col intro">
+      <h2 class="kinetic">Dawn. The nets catch the first light.</h2>
+      <p class="lede">By morning the lights are off, the pigeons have moved on and the building looks exactly as it did, with nothing getting in. Everything we fit, in one index.</p>
+    </div>
+    <div class="index" id="index"></div>
+    <div class="zones" id="zones"></div>
+    <div class="ticker" id="ticker" aria-label="Localities we serve"><div class="track" id="track"></div></div>
+  </section>
+</main>
+
+<footer class="foot" id="contact">
+  <div>
+    <img class="logo" src="../shared/img/brand-facility-logo.png" alt="Nature Facility Services" width="175" height="48">
+    <h3>Talk to us before the next roost.</h3>
+    <p id="f-phones"></p>
+    <p id="f-wa"></p>
+    <p id="f-mail"></p>
+  </div>
+  <div>
+    <p class="big" id="f-office-name"></p>
+    <p id="f-office"></p>
+  </div>
+  <div>
+    <p class="big">Hours</p>
+    <p id="f-hours"></p>
+    <p class="big">Also</p>
+    <p id="f-sister"></p>
+  </div>
+  <div class="fine"><span id="f-note"></span><span>Nets and treatments shown in the 3D scene are illustrative.</span></div>
+</footer>
+
+<aside class="panel" id="panel" hidden role="dialog" aria-labelledby="panel-h" aria-modal="false">
+  <button class="close" type="button" id="panel-close" aria-label="Close">&times;</button>
+  <p class="where" id="panel-where"></p>
+  <h3 id="panel-h"></h3>
+  <p id="panel-p"></p>
+  <ul id="panel-ul"></ul>
+  <div class="row"><a class="btn" id="panel-wa" href="#">Ask on WhatsApp</a><a class="link" id="panel-more" href="#">Service details</a></div>
+  <p class="note">Illustrative placement. Mesh, fixing and coverage are confirmed at the free survey.</p>
+</aside>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
