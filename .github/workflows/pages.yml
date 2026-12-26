@@ -1,4 +1,5 @@
-# Publishes the concept prototypes to GitHub Pages on every push to main.
+# Publishes the concept prototypes: every push to main is mirrored to the gh-pages
+# branch, which GitHub Pages serves at https://maheshekmore079994-pixel.github.io/naturefacilityservices/
 # No build step: the pages are static and load Three.js and GSAP from CDNs.
 name: pages
 on:
@@ -6,30 +7,16 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  deploy:
+  mirror:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
         with:
-          enablement: true
-      - name: Collect the site
-        run: |
-          mkdir -p _site
-          rsync -a --exclude node_modules --exclude shots --exclude .git --exclude .github --exclude _site ./ _site/
-          touch _site/.nojekyll
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          fetch-depth: 0
+      - name: Mirror main to gh-pages
+        run: git push --force origin HEAD:gh-pages
